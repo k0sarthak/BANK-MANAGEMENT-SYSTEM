@@ -1,0 +1,6 @@
+secret.toml
+data.json
+__pycache__/
+*.pyc
+.venv/
+.agents/
